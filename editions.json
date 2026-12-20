@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2026-12-21",
+      "stories": [
+        {
+          "category": "wild",
+          "headline": "国境地帯で姿を見せるシベリアトラとヒョウ、中国で監視体制が進む",
+          "summary": "ロシアと国境を接する中国東北部の黒龍江省では、野生のシベリアトラやヒョウが姿を見せる機会が増えている。東北虎豹国家公園では過去5年間に、衛星リモートセンシングやドローン巡回、地上の赤外線カメラ、IoT技術を組み合わせた監視システムが構築された。無線信号は公園の80％以上をカバーし、人工知能などもシベリアトラやヒョウの識別に活用されている。",
+          "sourceName": "english.news.cn",
+          "sourceUrl": "https://english.news.cn/20261210/a96a5a73b80742bba31a4fb25fd91483/c.html",
+          "imageAlt": "雪に覆われた公園にいるシベリアトラ",
+          "imageUrl": null
+        },
+        {
+          "category": "science",
+          "headline": "ユキヒョウは野生に約6118頭、バングラデシュではウンピョウを確認",
+          "summary": "国際自然保護連合が2026年12月3日に公表した更新評価では、成熟したユキヒョウは野生に約6118頭で、推定範囲は5352～7006頭とされた。同種は引き続き「危急種」に分類され、カザフスタンやロシア、中国の内モンゴルの一部など、姿を消した、または消えた可能性がある場所も初めて地図化された。バングラデシュ南東部では、4720カメラトラップ夜の調査で32か所中3か所で計9回ウンピョウが検出され、イナニ国立公園で初めて写真が確認された。",
+          "sourceName": "bigcatrescue.org",
+          "sourceUrl": "https://bigcatrescue.org/conservation-news/the-cats-we-rarely-see-new-findings-on-snow-leopards-and-clouded-leopards",
+          "imageAlt": "photo_realistic_wildlife_snow-leopard-clouded-leopard.jpg",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "6か月行方不明の猫デイジー、約64キロ離れたホテルで見つかり帰宅",
+          "summary": "ロンドン北部エンフィールドの3歳の茶トラ猫デイジーは、行方不明から6か月後、約40マイル（64キロ）離れたタンブリッジ・ウェルズのホテルで見つかった。職員がごみ箱で食べたり廊下を歩いたりする姿に気づき、3週間かけてクレートに入れて動物病院へ連れて行った。マイクロチップで飼い主のジャックさんとアイラさんが分かり、痩せていたもののけがのなかったデイジーは家に戻った。",
+          "sourceName": "www.tunbridgewells.co",
+          "sourceUrl": "https://www.tunbridgewells.co/news/daisy-cat-missing-six-months-found-mercure-tunbridge-wells-hotel-dec18e",
+          "imageAlt": "茶トラ猫のデイジー",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "12年前に行方不明の猫ジュニパー、マイクロチップで家族と再会",
+          "summary": "2歳のときに姿を消した灰色の猫ジュニパーは、12年後、米オレゴン州ベンドの保護施設に迷い猫として運ばれた。職員がマイクロチップを読み取ったことで身元と、12年前に行方不明届が出ていたことが分かった。再会の際、ジュニパーは最初隠れていたが、飼い主のバーニーさんが優しく声をかけると姿を現した。",
+          "sourceName": "wamiz.co.uk",
+          "sourceUrl": "https://wamiz.co.uk/news/205866/taken-new-name-strangers-cat-missing-12-years-reunited-family",
+          "imageAlt": "Juniper the cat",
+          "imageUrl": null
+        },
+        {
+          "category": "cute",
+          "headline": "岡山・総社市長、保護猫を「私設秘書」に迎える計画",
+          "summary": "岡山県総社市の市長が保護猫の里親をXで募ったところ、土曜日までに閲覧数が約6700万回に達した。市長に頬をこすりつけるシャム猫の動画には、国内外から多くのコメントが寄せられた。市長は自ら育てて「癒やし担当の私設秘書」にし、市の名前にちなんで「So」と名付ける計画だという。",
+          "sourceName": "www.japantimes.co.jp",
+          "sourceUrl": "https://www.japantimes.co.jp/news/2026/12/20/japan/rescued-kitten-mayors-secretary/",
+          "imageAlt": "A picture of a cat posted by Soji Mayor Soichi Kataoka on X",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "stories": [
         {
