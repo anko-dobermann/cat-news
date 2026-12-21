@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2026-12-22",
+      "stories": [
+        {
+          "category": "wild",
+          "headline": "シベリアトラとヒョウを見守る、中国東北部の空・地一体の監視網",
+          "imageAlt": "雪に覆われたシベリアトラ園のトラ",
+          "imageUrl": null,
+          "sourceName": "english.news.cn",
+          "sourceUrl": "https://english.news.cn/20261210/a96a5a73b80742bba31a4fb25fd91483/c.html",
+          "summary": "国際的な保護の取り組みが進む中、野生のシベリアトラやヒョウの姿が監視記録に捉えられている。中国東北トラ・ヒョウ国立公園では過去5年間に、衛星リモートセンシング、ドローンによる巡回、地上の赤外線カメラ、IoT技術を組み合わせた監視システムが整備され、公園の80％超を無線信号でカバーしている。AIなどがシベリアトラとヒョウを識別する精度は90％を超えるという。"
+        },
+        {
+          "category": "science",
+          "headline": "ユキヒョウの成熟個体は約6118頭、バングラデシュではウンピョウを初撮影",
+          "imageAlt": "photo_realistic_wildlife_snow-leopard-clouded-leopard.jpg",
+          "imageUrl": null,
+          "sourceName": "bigcatrescue.org",
+          "sourceUrl": "https://bigcatrescue.org/conservation-news/the-cats-we-rarely-see-new-findings-on-snow-leopards-and-clouded-leopards",
+          "summary": "IUCNが2026年12月3日に公表した評価では、野生のユキヒョウの成熟個体は約6118頭（推定5352〜7006頭）で、区分は「危急（Vulnerable）」のままだった。バングラデシュ南東部のイナニ国立公園では、4720カメラ・トラップ夜の調査で、32か所のカメラ設置地点のうち3か所で計9回ウンピョウが検出された。これは同公園で本土型ウンピョウが写真で確認された初めての例だという。"
+        },
+        {
+          "category": "rescue",
+          "headline": "高速道路の休憩所で行方不明の白猫ビリー、1か月余りで家族のもとへ",
+          "imageAlt": "Illustration for: Cat Billy Returned To Family After New York Thruway Rest Stop Loss",
+          "imageUrl": null,
+          "sourceName": "largoherald.com",
+          "sourceUrl": "https://largoherald.com/article/cat-billy-returned-to-family-after-new-york-thruway-rest-stop-loss/",
+          "summary": "白いペルシャ猫のビリーは、家族がモントリオールからフロリダへ引っ越す途中の11月8日、ニューヨーク州高速道路のモデナ休憩所で行方不明になった。1か月余り後、娘が12月13日にビリーを引き取り、翌日フロリダの自宅へ連れ帰った。救助から1週間余りたっても厚い毛の下では痩せたままで、家族は食事と健康を注意深く見守っているという。"
+        },
+        {
+          "category": "rescue",
+          "headline": "車中生活でも離れなかった2匹と再会、退役軍人の新しい住まい",
+          "imageAlt": "新しいアパートでバディとミスティと過ごすモハメドさん",
+          "imageUrl": null,
+          "sourceName": "www.tazzora.com",
+          "sourceUrl": "https://www.tazzora.com/story/patchogue-cats-home",
+          "summary": "陸軍州兵の退役軍人イルシャード・“モー”・モハメドさんは、住まいを失った後も猫のバディとミスティを置いていかず、2週間車の中で一緒に暮らした。一時的な住まいにいる間はPaws of Warが2匹の世話を引き受けた。緊急の開心手術を経てクリスマスの1週間前に新しいアパートへ移ったモハメドさんは2匹と再会し、猫たちが家にいることが自分のクリスマスだと話した。"
+        },
+        {
+          "category": "cute",
+          "headline": "6700万回見られた里親募集、総社市長が子猫を「私設秘書」に",
+          "imageAlt": "A picture of a cat posted by Soji Mayor Soichi Kataoka on X",
+          "imageUrl": null,
+          "sourceName": "www.japantimes.co.jp",
+          "sourceUrl": "https://www.japantimes.co.jp/news/2026/12/20/japan/rescued-kitten-mayors-secretary/",
+          "summary": "岡山県総社市長は、生後4か月のシャム猫の子猫の里親をXで募集したところ、土曜日までに閲覧回数が約6700万回に達した。市長に頬をすり寄せる動画には、国内外から多くのコメントが寄せられた。市長は子猫を自ら育て、市名にちなんで「ソウ」と名付け、自分を癒やす担当の私設秘書にすると話している。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "stories": [
         {
