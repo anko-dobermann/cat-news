@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2026-12-23",
+      "stories": [
+        {
+          "category": "wild",
+          "headline": "ロシアと中国の共同調査、アムールヒョウ223頭以上とアムールトラ147頭を確認",
+          "summary": "ロシアの「ヒョウの土地」国立公園と中国の東北虎豹国家公園による初めての共同調査で、子どもを含むアムールヒョウ少なくとも223頭とアムールトラ147頭が記録された。そのうちトラ21頭とヒョウ27頭は、両国を行き来していることが確認された。",
+          "sourceName": "www.findglocal.com",
+          "sourceUrl": "https://www.findglocal.com/GB/London/475818205444/WildCats-Conservation-Alliance",
+          "imageAlt": "アムールヒョウとアムールトラ",
+          "imageUrl": null
+        },
+        {
+          "category": "science",
+          "headline": "ユキヒョウは成熟個体約6118頭、バングラデシュではウンピョウを初撮影",
+          "summary": "IUCNが2026年12月3日に公表した更新評価では、野生の成熟したユキヒョウは約6118頭（推定5352〜7006頭）で、区分は「危急」のままとされた。一方、バングラデシュ南東部の研究では4720カメラトラップ夜でウンピョウが9回記録され、イナニ国立公園で初めて確認写真が撮られた。",
+          "sourceName": "bigcatrescue.org",
+          "sourceUrl": "https://bigcatrescue.org/conservation-news/the-cats-we-rarely-see-new-findings-on-snow-leopards-and-clouded-leopards",
+          "imageAlt": "photo_realistic_wildlife_snow-leopard-clouded-leopard.jpg",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "3年前にいなくなった猫ヴァルキリー、クリスマス前に家族のもとへ",
+          "summary": "オーストラリア・クイーンズランド州で、3年前に姿を消した猫のヴァルキリーが迷い猫としてウィラウォン動物再譲渡センターに持ち込まれ、家族と再会した。12月18日に一般の人に見つけられて同センターへ運ばれ、職員がマイクロチップを読み取って飼い主のスゼット・ネルソンさんに連絡した。",
+          "sourceName": "www.awlq.org.au",
+          "sourceUrl": "https://www.awlq.org.au/a-christmas-miracle-at-awlq-and-the-willawong-animal-rehoming-centre-cat-reunited-after-being-missing-for-three-years/",
+          "imageAlt": "飼い主と再会した猫ヴァルキリー",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "砂漠で木に縛られていた子猫2匹、大学生が救出",
+          "summary": "アラブ首長国連邦シャルジャのマダム砂漠で、卒業制作の写真撮影に来ていたシャルジャ大学の友人4人が猫の鳴き声を聞き、布で木に縛られたアラビアンマウの子猫2匹を見つけた。学生たちは保護団体バブルズ・ペット・レスキューの助言を受けながら約10分で2匹を自由にし、子猫たちはアラビア語で「命」を意味するハヤートとハヤーティと名付けられた。",
+          "sourceName": "www.khaleejtimes.com",
+          "sourceUrl": "https://www.khaleejtimes.com/uae/watch-university-students-rescue-abandoned-cats-tied-to-tree-in-sharjahs-madam-desert",
+          "imageAlt": "救出された子猫ハヤートとハヤーティ",
+          "imageUrl": null
+        },
+        {
+          "category": "cute",
+          "headline": "総社市長が保護子猫「にゃあちゃん」を引き取ることに",
+          "summary": "岡山県総社市のカタオカ・ソウイチ市長は12月20日、預かっていた生後4か月のシャムの子猫「にゃあちゃん」を自ら飼うと発表した。子猫は隣の倉敷市の駐車場で箱の中に入っているところを見つけられ、市長が里親を探す動画を投稿すると、国内外から市長自身が引き取るよう求める声が多く寄せられた。",
+          "sourceName": "asiadaily.org",
+          "sourceUrl": "https://asiadaily.org/news/23515/",
+          "imageAlt": "Soja Mayor to Keep Rescued Kitten After Appeal Draws Millions of Views",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "stories": [
         {
