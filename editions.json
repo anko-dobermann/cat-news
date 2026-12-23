@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2026-12-24",
+      "stories": [
+        {
+          "category": "wild",
+          "headline": "国境を越えるシベリアトラとヒョウを、AI監視システムが見守る",
+          "imageAlt": "雪に覆われたハルビンのシベリアトラ園にいるトラ",
+          "imageUrl": null,
+          "sourceName": "english.news.cn",
+          "sourceUrl": "https://english.news.cn/20261210/a96a5a73b80742bba31a4fb25fd91483/c.html",
+          "summary": "中国の東北虎豹国家公園では過去5年間に、衛星リモートセンシングやドローン巡回、地上の赤外線カメラ、IoT技術を組み合わせた監視システムが構築された。公園の80％を超える範囲に無線信号が届き、AIによるシベリアトラとヒョウの識別精度は90％を超えるという。国際的な保全の取り組みが進むなか、野生のシベリアトラやヒョウが中国とロシアの間を行き来している。"
+        },
+        {
+          "category": "science",
+          "headline": "ユキヒョウの成獣は約6,118頭、ウンピョウの撮影記録も報告",
+          "imageAlt": "photo_realistic_wildlife_snow-leopard-clouded-leopard.jpg",
+          "imageUrl": null,
+          "sourceName": "bigcatrescue.org",
+          "sourceUrl": "https://bigcatrescue.org/conservation-news/the-cats-we-rarely-see-new-findings-on-snow-leopards-and-clouded-leopards",
+          "summary": "IUCNが2026年12月3日に発表した更新評価では、野生のユキヒョウの成獣は約6,118頭と推定され、推定範囲は5,352～7,006頭で、種は引き続き「危急種」とされた。バングラデシュ南東部では、イナニ国立公園でウンピョウが初めて写真で確認された。2026年12月1日に『Oryx』に発表された研究では、4,720カメラトラップ夜の調査で、32か所中3か所のカメラ地点で計9回の検出があった。"
+        },
+        {
+          "category": "rescue",
+          "headline": "1か月行方不明のペルシャ猫ビリー、家族と再会",
+          "imageAlt": "白いペルシャ猫のビリー",
+          "imageUrl": null,
+          "sourceName": "westchester.news12-frontend.prod.alticeustech.com",
+          "sourceUrl": "https://westchester.news12-frontend.prod.alticeustech.com/2026/12/21/missing-persian-cat-reunited-with-family-in-florida-after-monthlong-journey-through-hudson-valley/2sTEZhMyu4XoffqGXXAWr5",
+          "summary": "白いペルシャ猫のビリーは、カナダからフロリダへ家族と移動する途中、アルスター郡のモデナ休憩所で車から逃げ出し、約1か月行方不明になっていた。数週間後、ロックランド郡のトラック停留所で見つかり、オンライン投稿を見た人が行方不明の投稿からビリーだと気づいた。地元の人々の協力で保護されたビリーは、数ポンド体重が減り、ダニが付いて脱水していたものの、フロリダの家族のもとに戻った。"
+        },
+        {
+          "category": "cute",
+          "headline": "馬フィンと親友になった猫スティービー、35マイル離れた場所から帰宅",
+          "imageAlt": "Libby Lindop A cat is sitting on the floor in front of a horse which is eating from a bucket. There is a structure including metal sheeting and wooden fencing around the horse and in the foreground but mostly out of shot is a person's head and the tip of a welly boot.",
+          "imageUrl": null,
+          "sourceName": "d33fn5lypxzr2z.cloudfront.net",
+          "sourceUrl": "https://d33fn5lypxzr2z.cloudfront.net/news/articles/ckm224897ppgo",
+          "summary": "猫のスティービーは今年5月に獣医で注射を受けて体調を崩した後、ストーク・オン・トレントの家から姿を消した。35マイル離れたテルフォードの馬の放牧地で暮らしているのが見つかり、馬のフィンとは親友になっていたという。マイクロチップを読み取って飼い主の情報が確認できたため、スティービーは家に戻ることができ、見つけた人は「クリスマスの奇跡」と話した。"
+        },
+        {
+          "category": "rescue",
+          "headline": "砂漠で木につながれていた2匹の猫、大学生4人に救出される",
+          "imageAlt": "救出されたアラビアン・マウの猫2匹",
+          "imageUrl": null,
+          "sourceName": "www.khaleejtimes.com",
+          "sourceUrl": "https://www.khaleejtimes.com/uae/watch-university-students-rescue-abandoned-cats-tied-to-tree-in-sharjahs-madam-desert",
+          "summary": "11月23日、シャルジャ大学の友人4人が卒業制作の写真撮影でマダム砂漠を訪れた際、猫の鳴き声を聞き、布で木につながれたアラビアン・マウ2匹を見つけた。学生たちは保護団体バブルズ・ペット・レスキューの助言を受けながら約10分で拘束を解き、2匹を自由にした。2匹はアラビア語で「命」を意味するハヤートとハヤティと名付けられた。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "stories": [
         {
