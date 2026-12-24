@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2026-12-25",
+      "stories": [
+        {
+          "category": "wild",
+          "headline": "中ロ初の共同調査、アムールヒョウ223頭・アムールトラ147頭を確認",
+          "summary": "ロシアの「ヒョウの土地」国立公園と中国の東北虎豹国家公園による両種初の共同調査で、子を含め少なくともアムールヒョウ223頭とアムールトラ147頭が記録された。そのうちトラ21頭とヒョウ27頭が、両国間を移動していることが確認された。",
+          "sourceName": "www.findglocal.com",
+          "sourceUrl": "https://www.findglocal.com/GB/London/475818205444/WildCats-Conservation-Alliance",
+          "imageAlt": "アムールヒョウとアムールトラの姿",
+          "imageUrl": null
+        },
+        {
+          "category": "science",
+          "headline": "ユキヒョウは約6,118頭、バングラデシュではウンピョウ初撮影",
+          "summary": "国際自然保護連合が12月3日に公表した更新評価では、野生の成熟したユキヒョウは約6,118頭（推定範囲5,352〜7,006頭）で、「危急種」のままだった。一方、バングラデシュ南東部のイナニ国立公園では、4,720カメラトラップ夜の調査で32か所中3か所で計9回ウンピョウが検出され、同公園で初めて撮影が確認された。",
+          "sourceName": "bigcatrescue.org",
+          "sourceUrl": "https://bigcatrescue.org/conservation-news/the-cats-we-rarely-see-new-findings-on-snow-leopards-and-clouded-leopards",
+          "imageAlt": "photo_realistic_wildlife_snow-leopard-clouded-leopard.jpg",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "引っ越しトラックに忍び込んだ猫、運転手が往復16時間以上かけて帰宅",
+          "summary": "ミズーリ州の猫ミス・エルビスは引っ越しトラックの荷台に入り込み、3日かけてシカゴまで運ばれてしまった。運転手のアンソニー・ゼリさんは自宅で世話をしたうえ、自家用車で往復16時間以上かけて、クリスマス前に飼い主エブリン・エルモアさんのもとへ送り届けた。",
+          "sourceName": "desmoinesherald.com",
+          "sourceUrl": "https://desmoinesherald.com/stories/driver-returns-cat-for-christmas-after-it-sneaks-into-moving-truck,2376843",
+          "imageAlt": "飼い主と再会する猫ミス・エルビス",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "約6か月離れた退役軍人と愛猫2匹、新居で再会",
+          "summary": "陸軍州兵の退役軍人イルシャード「モ」・モハメドさんは、緊急用住宅で暮らす間離れていた3歳の猫バディとミスティと、12月18日にロングアイランドのパッチョーグの新居で再会した。離れている間は団体Paws of Warが2匹を預かり、General Needsが一緒に暮らせる住まいへの引っ越しを手伝った。",
+          "sourceName": "www.petcritics.com",
+          "sourceUrl": "https://www.petcritics.com/veteran-mo-mohamed-reunites-cats/",
+          "imageAlt": "A smiling man holds a black cat in front of an open closet in an apartment",
+          "imageUrl": null
+        },
+        {
+          "category": "cute",
+          "headline": "総社市長に頬をすり寄せた子猫、6,700万回再生で「秘書」に",
+          "summary": "岡山県総社市の片岡聡一市長が里親を探してXに投稿した、生後約4か月の保護シャム子猫の動画は、12月19日までに約6,700万回再生された。頬をすり寄せる姿が話題となり、市長は子猫を引き取って「癒やし担当の秘書」にする考えを示した。",
+          "sourceName": "www.newspointapp.com",
+          "sourceUrl": "https://www.newspointapp.com/english/world/millions-saw-a-rescued-kitten-rub-its-cheek-against-japans-soja-mayor-after-the-video-reportedly-drew-67-million-views-and-adoption-offers-he-plans-to-keep-it-as-his-private-secretary-toi/articleshow/145048206b7a61d898719cd11ff66908210a45b1",
+          "imageAlt": "片岡総社市長に頬をすり寄せるシャムの子猫",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "stories": [
         {
