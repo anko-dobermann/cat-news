@@ -1,6 +1,65 @@
 {
   "editions": [
     {
+      "date": "2026-12-26",
+      "stories": [
+        {
+          "category": "wild",
+          "headline": "ネパールの野生トラ、推定429頭に増加",
+          "summary": "ネパールの野生トラは推定429頭となり、4年前の355頭から増えたことが2026年7月に発表された。増加は主に新しい国立公園で見られ、古い国立公園では頭数が少ないという。16年前と比べると、ほぼ4倍になった。",
+          "sourceName": "media.com",
+          "sourceUrl": "https://media.com/news/in-2026-tigers-grab-headlines-among-big-cats-in-nepal-yurlmyplixotgk1ts1",
+          "imageAlt": "ネパールの野生のトラ",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "馬と暮らしていた迷い猫、5か月ぶりに帰宅",
+          "summary": "英国ストーク・オン・トレントの猫スティービーは、5月に獣医で注射を受けて副作用が出た後に行方不明になった。約5か月後、約35マイル離れたテルフォードで馬のフィンと野原で暮らしているところが見つかり、マイクロチップの読み取りを経て帰宅した。",
+          "sourceName": "timesofindia.indiatimes.com",
+          "sourceUrl": "https://timesofindia.indiatimes.com/world/uk/a-cat-went-missing-from-his-home-in-stoke-on-trent-after-a-scary-vet-visit-and-5-months-later-he-was-found-35-miles-away-living-in-a-field-with-a-horse-named-fin-where-a-microchip-scan-finally-got-him-home/articleshow/137007824.cms?utm_source=bloggersminds.com&utm_medium=referral&utm_campaign=outbound_links",
+          "imageAlt": "馬のフィンのそばにいる猫のスティービー",
+          "imageUrl": null
+        },
+        {
+          "category": "cute",
+          "headline": "市長の頬にすり寄った子猫、6700万回再生で「秘書」に",
+          "summary": "岡山県総社市の片岡聡一市長は12月16日、近くの倉敷市の駐車場で段ボール箱に入れて捨てられていた生後4か月のシャム猫の子猫について、里親募集の動画をXに投稿した。市長の頬にすり寄る様子が話題となり、動画は土曜日までに約6700万回再生された。市長は家族と話し合い、子猫を自宅に迎え、「秘書」の肩書きも与えることにした。",
+          "sourceName": "happylovingpets.com",
+          "sourceUrl": "https://happylovingpets.com/rescued-kitten-japanese-mayor-secretary-so/",
+          "imageAlt": "片岡市長の頬にすり寄るシャム猫の子猫",
+          "imageUrl": null
+        },
+        {
+          "category": "science",
+          "headline": "ロ中共同調査でアムールトラ147頭、ヒョウ223頭以上を確認",
+          "summary": "ロシアと中国の国立公園が初めて共同で調査し、アムールヒョウ少なくとも223頭と、子どもを含むアムールトラ147頭を確認した。そのうちトラ21頭とヒョウ27頭は、両国を行き来していたという。",
+          "sourceName": "www.findglocal.com",
+          "sourceUrl": "https://www.findglocal.com/GB/London/475818205444/WildCats-Conservation-Alliance",
+          "imageAlt": "アムールヒョウの姿",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "引っ越しトラックでシカゴへ行った猫、往復16時間で帰宅",
+          "summary": "米ミズーリ州ヒギンズビルの猫ミス・エルビスは、クリスマスの前週に引っ越しトラックの荷台に入り込み、シカゴまで3日間乗ってしまった。運転手のアンソニー・ゼリさんは自家用車で往復16時間以上かけて送り届け、火曜日の朝に家族と再会した。",
+          "sourceName": "www.tmj4.com",
+          "sourceUrl": "https://www.tmj4.com/us-news/driver-returns-pet-for-christmas-after-cat-sneaks-into-moving-truck",
+          "imageAlt": "Chicago moving truck driver returns Missouri pet for Christmas after cat sneaks into moving truck",
+          "imageUrl": null
+        },
+        {
+          "category": "cute",
+          "headline": "保護施設職員にクリスマスのサプライズ、大好きな子猫を迎えることに",
+          "summary": "バンゴー・ヒューメイン・ソサエティの職員チェルシーさんは12月18日、気に入っていたライコイの保護子猫キャッシュをクリスマスのサプライズとして贈られた。パートナーと同僚が協力して企画し、パートナーはサプライズを明かす詩も用意していた。",
+          "sourceName": "pethelpful.com",
+          "sourceUrl": "https://pethelpful.com/pet-news/shelter-employee-gets-christmas-surprise-when-partner-adopts-rescue-kitten",
+          "imageAlt": "ライコイの子猫キャッシュ",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "stories": [
         {
