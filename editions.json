@@ -1,6 +1,65 @@
 {
   "editions": [
     {
+      "date": "2026-12-27",
+      "stories": [
+        {
+          "category": "wild",
+          "headline": "ネパールの野生トラ、推定429頭に増加",
+          "summary": "2026年7月に発表された推定では、ネパールの野生トラは429頭で、4年前の355頭から増え、16年前のほぼ4倍になった。増加のほぼすべては新しい国立公園が担い、古い国立公園ではトラがより少ないという。大型猫に慣れていない地域社会との衝突が増える可能性も指摘されている。",
+          "sourceName": "media.com",
+          "sourceUrl": "https://media.com/news/in-2026-tigers-grab-headlines-among-big-cats-in-nepal-yurlmyplixotgk1ts1",
+          "imageAlt": "ネパールの国立公園に生息する野生のトラ",
+          "imageUrl": null
+        },
+        {
+          "category": "science",
+          "headline": "韓国でヤマネコからH5N1確認、ネパールでは匂いで大型猫を遠ざける試験",
+          "summary": "韓国・忠清南道瑞山市のカンウォル湖付近で死んでいたヤマネコから、高病原性鳥インフルエンザH5N1が確認された。主にげっ歯類や鳥を食べるこのヤマネコは韓国で絶滅危惧II級に指定されており、2026年10月23日に訪問者から報告され、11月2日に検査で陽性が確認された。一方ネパールのカタ回廊では、大型猫の匂いマーキングに含まれる化学物質の人工版を放出してトラやヒョウを村から遠ざける試みが行われ、2025年3月にはベンガルトラが匂いの装置を嗅いで引き返す様子がカメラに映った。",
+          "sourceName": "bigcatrescue.org",
+          "sourceUrl": "https://bigcatrescue.org/conservation-news/wild-cat-roundup-26-11-02",
+          "imageAlt": "匂いの装置に近づくベンガルトラ",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "行方不明の猫スティービー、35マイル先で馬フィンと暮らしていた",
+          "summary": "スティービーは2024年に引き取られた元野良猫で、5月に動物病院で注射を受けて副反応が出た後に姿を消した。5か月後、ストーク・オン・トレントの家から約35マイル離れたテルフォードで、馬フィンと一緒にいるのが見つかり、飼い主と再会した。",
+          "sourceName": "timesofindia.indiatimes.com",
+          "sourceUrl": "https://timesofindia.indiatimes.com/world/uk/a-cat-went-missing-from-his-home-in-stoke-on-trent-after-a-scary-vet-visit-and-5-months-later-he-was-found-35-miles-away-living-in-a-field-with-a-horse-named-fin-where-a-microchip-scan-finally-got-him-home/articleshow/137007824.cms",
+          "imageAlt": "馬フィンのそばにいる猫スティービー",
+          "imageUrl": null
+        },
+        {
+          "category": "cute",
+          "headline": "総社市長に頬をすり寄せた子猫、6700万回再生で「癒やし担当秘書」に",
+          "summary": "岡山県総社市の片岡聡一市長は2026年12月16日、捨てられていた生後約4か月のシャム猫の子猫を引き取り、里親を募集しているとXに投稿した。市長に頬をすり寄せる動画は12月19日までに約6700万回再生され、約5万回リポストされた。市長は子猫を自分で飼い、「癒やし担当の私設秘書」にする意向を示した。",
+          "sourceName": "www.newspointapp.com",
+          "sourceUrl": "https://www.newspointapp.com/english/world/millions-saw-a-rescued-kitten-rub-its-cheek-against-japans-soja-mayor-after-the-video-reportedly-drew-67-million-views-and-adoption-offers-he-plans-to-keep-it-as-his-private-secretary-toi/articleshow/145048206b7a61d898719cd11ff66908210a45b1",
+          "imageAlt": "片岡市長に頬をすり寄せるシャム猫の子猫",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "保護施設で12年過ごした猫ピストル、動画を見た男性の家へ",
+          "summary": "ピストルは2014年に子猫で保護施設に入り、4,434日間過ごした。誰にも選ばれなかった猫についての動画をソーシャルメディアで見たコルトン・カーライルさんは、すぐに里親申請を決めた。歯のないピストルはウェットフードに切り替えられ、KFCの一切れでカーライルさんの手から食べるようになった。",
+          "sourceName": "easyeverydayrecipes.com",
+          "sourceUrl": "https://easyeverydayrecipes.com/pistol-the-cat-spent-12-years-in-a-shelter-hiding-from-visitors-then-a-man-saw-one-video-and-took-him-home/",
+          "imageAlt": "Tabby cat tucked into a gray blanket",
+          "imageUrl": null
+        },
+        {
+          "category": "cute",
+          "headline": "雨のキャンパスで、学生が置いた黒い傘の下に寄り添う2匹の茶トラ猫",
+          "summary": "中国・江蘇省の大学キャンパスで、学生が雨に濡れる2匹の野良猫に気づき、開いた黒い傘をその上に置いた。2026年9月下旬に中国のソーシャルメディアで共有された動画には、濡れた芝生で傘の下に寄り添う2匹が映っていた。",
+          "sourceName": "nathanistic.com",
+          "sourceUrl": "https://nathanistic.com/two-ginger-cats-huddled-under-a-students-umbrella",
+          "imageAlt": "黒い傘の下で寄り添う2匹の茶トラ猫",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "stories": [
         {
