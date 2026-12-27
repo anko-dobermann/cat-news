@@ -1,6 +1,65 @@
 {
   "editions": [
     {
+      "date": "2026-12-28",
+      "stories": [
+        {
+          "category": "science",
+          "headline": "中ロ国境を自由に行き来するシベリアトラとヒョウ、AI監視が支える保護",
+          "summary": "中国北東部の東北虎豹国家公園では、過去5年で衛星リモートセンシングやドローン巡回、地上の赤外線カメラ、IoTを組み合わせた監視システムが整備された。無線通信は園内の80％超をカバーし、AIによるシベリアトラとヒョウの識別精度は90％を超えるという。国際的な保護の取り組みが進むなか、野生のシベリアトラやヒョウの姿が監視記録で捉えられている。",
+          "sourceName": "english.news.cn",
+          "sourceUrl": "https://english.news.cn/20261210/a96a5a73b80742bba31a4fb25fd91483/c.html",
+          "imageAlt": "中国北東部の雪景色の中にいるトラ",
+          "imageUrl": null
+        },
+        {
+          "category": "wild",
+          "headline": "ネパールの野生トラ、推定429頭に増加",
+          "summary": "ネパールでは2026年7月、野生トラの推定数が429頭と発表され、4年前の355頭から増え、16年前と比べてほぼ4倍になった。増加の大部分は新しい国立公園で見られ、古い国立公園ではトラが減っているという。大型の猫科動物に慣れていない地域では、人との衝突が増える可能性も指摘されている。",
+          "sourceName": "media.com",
+          "sourceUrl": "https://media.com/news/in-2026-tigers-grab-headlines-among-big-cats-in-nepal-yurlmyplixotgk1ts1",
+          "imageAlt": "ネパールの森を歩く野生のトラ",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "行方不明の猫、35マイル先で馬フィンと暮らして発見され帰宅",
+          "summary": "ストーク・オン・トレントの猫スティービーは、獣医で注射を受けて体調を崩した後、5月に姿を消した。その後、約35マイル離れたテルフォードで、リビー・リンドップさんの馬フィンのいる野原で暮らしているところが見つかった。2024年に元野良猫として引き取られたスティービーは、飼い主と再会した。",
+          "sourceName": "timesofindia.indiatimes.com",
+          "sourceUrl": "https://timesofindia.indiatimes.com/world/uk/a-cat-went-missing-from-his-home-in-stoke-on-trent-after-a-scary-vet-visit-and-5-months-later-he-was-found-35-miles-away-living-in-a-field-with-a-horse-named-fin-where-a-microchip-scan-finally-got-him-home/articleshow/137007824.cms",
+          "imageAlt": "馬フィンのそばにいる猫スティービー",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "引っ越しトラックに紛れ込んだ子猫、運転手が約950マイル往復して帰宅支援",
+          "summary": "ミズーリ州ヒギンズビルの生後8か月の猫ミス・エルビスは、クリスマス前の週に近所の引っ越しトラックへ入り込み、シカゴまで運ばれた。運転手のアンソニー・ゼリさんは自家用車で約950マイルを往復し、16時間以上運転してエルビスを飼い主のもとへ届けた。飼い主のエベリン・エルモアさんは、無事の帰りを祈った30分後に連絡を受けたという。",
+          "sourceName": "nypost.com",
+          "sourceUrl": "https://nypost.com/2026/12/26/us-news/driver-makes-950-mile-round-trip-from-chicago-to-missouri-to-return-kitten-that-snuck-onto-his-moving-truck/",
+          "imageAlt": "飼い主のもとへ戻る子猫ミス・エルビス",
+          "imageUrl": null
+        },
+        {
+          "category": "cute",
+          "headline": "市長に頬をすり寄せた保護子猫、動画約6700万回再生で話題に",
+          "summary": "岡山県総社市の片岡聡一市長は2026年12月16日、約4か月のシャムの保護子猫について、里親募集の短い動画をXに投稿した。子猫は倉敷市の駐車場で段ボール箱に入れられ捨てられているところを発見され、市長のもとに預けられていた。約11秒の動画では子猫が市長の顔に頬を何度もすり寄せ、12月19日までに約6700万回再生された。",
+          "sourceName": "theleadingnewssite.blogspot.com",
+          "sourceUrl": "http://theleadingnewssite.blogspot.com/2026/12/67-million-watched-this-rescued-kitten.html",
+          "imageAlt": "市長の顔に頬をすり寄せるシャムの子猫",
+          "imageUrl": null
+        },
+        {
+          "category": "cute",
+          "headline": "雨のキャンパスで、学生の黒い傘の下に寄り添う茶色の猫2匹",
+          "summary": "中国江蘇省南京市の大学では、雨に打たれていた野良猫2匹に、学生が開いた黒い傘を差し掛けた。濡れたキャンパスの芝生で傘の下に寄り添う2匹の様子は動画に収められた。その映像は2026年9月下旬に中国のSNSで共有された。",
+          "sourceName": "nathanistic.com",
+          "sourceUrl": "https://nathanistic.com/two-ginger-cats-huddled-under-a-students-umbrella",
+          "imageAlt": "黒い傘の下で寄り添う茶色の猫2匹",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "stories": [
         {
