@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2026-12-29",
+      "stories": [
+        {
+          "category": "wild",
+          "headline": "ネパールの野生トラ、推定429頭に増加",
+          "summary": "2026年7月、ネパールの野生トラは推定429頭と発表され、4年前の355頭から増え、16年前の約4倍になった。増加の大半は新しい国立公園で見られ、古い国立公園ではトラが減っているという。大型のネコ科動物に慣れていない地域社会との衝突が増える可能性も指摘されている。",
+          "sourceName": "media.com",
+          "sourceUrl": "https://media.com/news/in-2026-tigers-grab-headlines-among-big-cats-in-nepal-yurlmyplixotgk1ts1",
+          "imageAlt": "ネパールの野生のトラ",
+          "imageUrl": null
+        },
+        {
+          "category": "science",
+          "headline": "露中共同調査でアムールヒョウ223頭以上、アムールトラ147頭を確認",
+          "summary": "ロシアと中国の国立公園による両種の初の共同調査で、子も含めアムールヒョウ少なくとも223頭とアムールトラ147頭が記録された。そのうちトラ21頭とヒョウ27頭が、両国の間を移動していることが確認された。",
+          "sourceName": "www.findglocal.com",
+          "sourceUrl": "https://www.findglocal.com/GB/London/475818205444/WildCats-Conservation-Alliance",
+          "imageAlt": "アムールヒョウ",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "7か月行方不明だった猫フロ、クリスマス前に飼い主と再会",
+          "summary": "クリスマス休暇を前に工場の人々が帰宅する頃、ソリーと呼ばれていた猫がラムズボトムの動物保護施設に保護された。マイクロチップを確認すると、5月から行方不明だったフロだと分かり、最新だった連絡先から飼い主に連絡できた。飼い主が「フロイー、ママが来たよ」と呼ぶとフロは駆け寄り、7か月ぶりにクリスマスに間に合って帰宅することになった。",
+          "sourceName": "www.burytimes.co.uk",
+          "sourceUrl": "https://www.burytimes.co.uk/news/26847837.missing-cat-reunited-owners-seven-months-apart/",
+          "imageAlt": "飼い主と再会する猫フロ",
+          "imageUrl": null
+        },
+        {
+          "category": "cute",
+          "headline": "保護子猫が市長にすり寄る動画、約6700万回視聴",
+          "summary": "岡山県総社市の市長は2026年12月16日、約4か月の保護されたシャムの子猫の里親を募る動画をXに投稿した。約11秒の動画では、子猫が市長の顔に頬をこすりつけ、前足を伸ばす様子が映っている。投稿は12月19日までに約6700万回視聴され、約5万回リポストされた。",
+          "sourceName": "theleadingnewssite.blogspot.com",
+          "sourceUrl": "http://theleadingnewssite.blogspot.com/2026/12/67-million-watched-this-rescued-kitten.html",
+          "imageAlt": "市長にすり寄るシャムの子猫",
+          "imageUrl": null
+        },
+        {
+          "category": "cute",
+          "headline": "霜に覆われた五台山の寺院猫「スカイ・ドウェラー」が話題に",
+          "summary": "中国山西省の五台山の寺院近くに住む茶トラの雄猫が、「スカイ・ドウェラー」と呼ばれて12月にインターネットで話題になった。雪に覆われた石造りの中庭を歩き、毛に氷の結晶を付けた姿の写真や動画が広がった。五台山は標高3061メートルで、猫のいる峰は五つの峰の中で最も高く、12月の気温はマイナス10度ほどまで下がるという。",
+          "sourceName": "www.goodcattery.com",
+          "sourceUrl": "https://www.goodcattery.com/blog/sky-dweller-mount-wutai-monastery-cat-viral-2026",
+          "imageAlt": "霜を付けた五台山の茶トラ猫",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "stories": [
         {
