@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2026-12-30",
+      "stories": [
+        {
+          "category": "wild",
+          "headline": "ネパールの野生トラ、推定429頭に増加",
+          "summary": "ネパールの野生トラは推定429頭となり、4年前の355頭から増えたと7月に発表された。増加のほとんどは新しい国立公園に集中しており、大型猫科動物に慣れていない地域社会との衝突が増える可能性も指摘されている。",
+          "sourceName": "media.com",
+          "sourceUrl": "https://media.com/news/in-2026-tigers-grab-headlines-among-big-cats-in-nepal-yurlmyplixotgk1ts1",
+          "imageAlt": "森の中を歩くベンガルトラ",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "引っ越しトラックでシカゴへ、子猫が16時間の旅で帰宅",
+          "summary": "ミズーリ州ヒギンズビルの生後8か月の猫ミス・エルビスは、引っ越しトラックの荷台に入り込み、シカゴ中心部まで500マイル運ばれた。運転手のアンソニー・ゼリさんは自宅で食事を与えた後、自分の車で16時間以上の往復をして送り届けた。ミス・エルビスはクリスマスの直前に飼い主エブリン・エルモアさんのもとへ戻った。",
+          "sourceName": "scoop.upworthy.com",
+          "sourceUrl": "https://scoop.upworthy.com/cat-accidentally-travels-500-miles-in-a-moving-truck-gsn",
+          "imageAlt": "飼い主のもとへ戻った子猫ミス・エルビス",
+          "imageUrl": null
+        },
+        {
+          "category": "cute",
+          "headline": "標高3061メートルの山で霜をまとう茶トラ猫",
+          "summary": "中国山西省の五台山北峰にある寺院近くに住む茶トラの雄猫が、眉や毛に霜を付けた姿で注目を集めている。雪に覆われた石造りの中庭を歩く動画や写真は12月初めから広がり、標高3061メートルの山では12月の気温がマイナス10度ほどまで下がるという。名前も飼い主も確認されていない。",
+          "sourceName": "goodcattery.com",
+          "sourceUrl": "https://goodcattery.com/blog/sky-dweller-mount-wutai-monastery-cat-viral-2026",
+          "imageAlt": "雪の中庭を歩く、霜を付けた茶トラ猫",
+          "imageUrl": null
+        },
+        {
+          "category": "science",
+          "headline": "韓国で野生ヤマネコからH5N1確認",
+          "summary": "韓国・瑞山のガンウォル湖近くで死んで見つかった野生のヤマネコから、高病原性鳥インフルエンザH5N1が確認された。韓国で絶滅危惧II級に指定されるこの個体は10月23日に来訪者によって報告され、11月2日に検査で陽性が確定した。",
+          "sourceName": "bigcatrescue.org",
+          "sourceUrl": "https://bigcatrescue.org/conservation-news/wild-cat-roundup-26-11-02",
+          "imageAlt": "野生のヤマネコの姿",
+          "imageUrl": null
+        },
+        {
+          "category": "other",
+          "headline": "連れ去られた店猫ジャバル、飼い主のもとへ戻る",
+          "summary": "ニューヨークの食料品店で人気だった生後3か月の子猫ジャバルが、路上で連れ去られた後に飼い主イマド・「ジミー」・インナブさんのもとへ戻った。飼い主は安全な帰還に500ドルの謝礼を提示していた。女性1人は警察に拘束されたが、火曜日の時点では起訴されていなかった。",
+          "sourceName": "bmawire.com",
+          "sourceUrl": "https://bmawire.com/nyc-bodega-cat-jabal-returned-after-being-snatched-from-street-owner-had-announced-500-no-questions-asked-reward-woman-in-custody/",
+          "imageAlt": "食料品店で過ごす子猫ジャバル",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "stories": [
         {
