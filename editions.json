@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "stories": [
+        {
+          "category": "science",
+          "headline": "衛星とAIで見守る、中国東北部の野生トラとヒョウ",
+          "summary": "中国黒竜江省の東寧では、野生のシベリアトラが姿を見せる場面が増えていると報じられた。東北虎豹国家公園では過去5年間に衛星リモートセンシング、ドローン巡回、地上の赤外線カメラ、IoTを組み合わせた監視システムが構築された。無線信号は公園の80％超をカバーし、人工知能などの先端技術も活用されている。",
+          "sourceName": "english.news.cn",
+          "sourceUrl": "https://english.news.cn/20261210/a96a5a73b80742bba31a4fb25fd91483/c.html",
+          "imageAlt": "雪に覆われたシベリアトラ公園にいるトラ",
+          "imageUrl": null
+        },
+        {
+          "category": "wild",
+          "headline": "ネパールの野生トラは推定429頭、4年前から増加",
+          "summary": "2026年7月に発表された推計で、ネパールの野生トラは429頭となり、4年前の355頭から増えて16年前の約4倍になった。増加のほぼすべては新しい国立公園で起きており、大型猫科動物に慣れていない地域社会との衝突が増える可能性がある。ヒョウ、ユキヒョウ、ヒマラヤオオカミが異なる獲物を食べ分けて衝突を避けているという研究も紹介されている。",
+          "sourceName": "media.com",
+          "sourceUrl": "https://media.com/news/in-2026-tigers-grab-headlines-among-big-cats-in-nepal-yurlmyplixotgk1ts1",
+          "imageAlt": "ネパールの野生トラ",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "引っ越しで消えた猫ロンロン、11年ぶりに飼い主と再会",
+          "summary": "フランスのマンシュで2015年に引っ越しの混乱の中で姿を消した14歳の茶色の猫ロンロンが、保護団体に連れてこられた際にマイクロチップで特定された。フランスのペット登録を確認したところ、飼い主セシルの携帯電話番号が2015年以来変わっておらず、最初の連絡でつながった。ロンロンは11年ぶりに飼い主と再会した。",
+          "sourceName": "vlive-ment.aws.liv.mondia.io",
+          "sourceUrl": "https://vlive-ment.aws.liv.mondia.io/news/animals/ginger-cat-lost-during-a-house-move-reunited-with-owner-11-years-later-thanks-to-microchip/872eda72e112426755db38b4968f6149ee715569",
+          "imageAlt": "14歳の茶色の猫ロンロン",
+          "imageUrl": null
+        },
+        {
+          "category": "cute",
+          "headline": "総社市長のかわいい「秘書」は生後4か月の保護子猫ソー",
+          "summary": "岡山県総社市で、市長の四本足の「個人秘書」として紹介された生後4か月の保護されたシャムの子猫ソーが、テレビに市長と並んで登場した。ソーの役割は市長の心の健康を見守ることと、住まいを失った動物たちへの関心を集めることだとされている。市長の顔にすり寄る映像は12月19日までに約6700万回再生され、約5万件リポストされた。",
+          "sourceName": "sundayguardianlive.com",
+          "sourceUrl": "https://sundayguardianlive.com/trending/watch-viral-video-japan-cutest-new-government-official-is-a-rescued-kitten-meet-mayors-four-legged-personal-secretary-trending-news-342884/",
+          "imageAlt": "市長の顔にすり寄るシャムの子猫ソー",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "職場を共有した約11キロのシニア猫、保護施設職員に引き取られる",
+          "summary": "バーモント州の保護施設に預けられ里親を待っていた12歳で24ポンドの猫スロッピー・ジョーは、職員シドニーのオフィスを共有していた。その後シドニーがスロッピー・ジョーを自宅に引き取った。保護施設が11月22日に発表した里親決定の投稿には、Instagramで4万1000件を超える「いいね」が集まった。",
+          "sourceName": "lite.dailyadvent.com",
+          "sourceUrl": "https://lite.dailyadvent.com/detail/3b54697261208en_in?uid=68c12f003b21cca1bdb2a468283431db&country=in&language=en&category=main&page=13",
+          "imageAlt": "Vermont shelter worker adopts 24-pound senior cat after sharing her office with him",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "stories": [
         {
