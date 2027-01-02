@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2027-01-02",
+      "stories": [
+        {
+          "category": "wild",
+          "headline": "インドで2026年にトラ175頭が死亡",
+          "summary": "インドの国立トラ保護局が2026年12月29日までに記録したトラの死は175頭で、2027年1月1日に公表された年末のまとめで示された。州別ではマディヤ・プラデーシュ州が65頭と最も多く、同州当局は50頭を縄張り争いなどの自然な原因による死としている。",
+          "sourceName": "www.digi-vets.com",
+          "sourceUrl": "https://www.digi-vets.com/2027/01/tiger-leopard-deaths-india-2026-vet-view.html",
+          "imageAlt": "草むらを歩くトラ",
+          "imageUrl": null
+        },
+        {
+          "category": "science",
+          "headline": "AI識別精度90％超、トラとヒョウの監視システム",
+          "summary": "中国東北部の東北虎豹国家公園では、過去5年間に衛星リモートセンシング、ドローン巡回、地上の赤外線カメラ、IoT技術を組み合わせた監視システムが構築された。無線通信は公園の80％超をカバーし、AIによるシベリアトラとヒョウの識別精度は90％を超えるという。",
+          "sourceName": "english.news.cn",
+          "sourceUrl": "https://english.news.cn/20261210/a96a5a73b80742bba31a4fb25fd91483/c.html",
+          "imageAlt": "雪に覆われた場所にいるトラ",
+          "imageUrl": null
+        },
+        {
+          "category": "rescue",
+          "headline": "約3年行方不明の猫ネビュラ、クリスマス前に家族と再会",
+          "summary": "カナダ・マニトバ州で2024年4月に姿を消した猫ネビュラについて、家族はクリスマス直前に、約8キロ離れたジルーの近くで見つかったとの連絡を受けた。避妊手術の際に付けられた耳のタトゥーから飼い主が特定され、帰宅したネビュラはロシェルさんの後をついて回り、肩に寄り添っているという。",
+          "sourceName": "www.goodnewsinstead.com",
+          "sourceUrl": "https://www.goodnewsinstead.com/culture/manitoba-family-celebrates-christmas-reunion-with-cat-missing-nearly-three-years",
+          "imageAlt": "飼い主の肩に寄り添う猫ネビュラ",
+          "imageUrl": null
+        },
+        {
+          "category": "cute",
+          "headline": "保護子猫「ソー」、総社市長の“秘書”としてテレビ登場",
+          "summary": "岡山県総社市では、生後4か月の保護されたシャム猫の子猫ソーが、市長の四本足の“秘書”としてテレビに登場した。ソーの役割は市長の心の健康を見守り、家を持たない動物への関心を集めることだとされている。",
+          "sourceName": "sundayguardianlive.com",
+          "sourceUrl": "https://sundayguardianlive.com/trending/watch-viral-video-japan-cutest-new-government-official-is-a-rescued-kitten-meet-mayors-four-legged-personal-secretary-trending-news-342884/",
+          "imageAlt": "市長の顔に頬を寄せる子猫ソー",
+          "imageUrl": null
+        },
+        {
+          "category": "other",
+          "headline": "返送用の箱に入って600マイル近く移動した猫ブルーベリー",
+          "summary": "米サウスダコタ州の猫ブルーベリーは、飼い主が気づかないうちに返送用の箱に入れられ、約1日後にネブラスカ州オマハの施設でUPSの従業員に発見された。その時点で600マイル近く移動していたブルーベリーは、感謝祭のためにサウスダコタ州へ向かう獣医師の助けで帰宅し、飼い主によれば冒険にも動じていない様子だったという。",
+          "sourceName": "cat-universe.com",
+          "sourceUrl": "https://cat-universe.com/cat-accidentally-shipped-nearly-600-miles-in-a-parcel-is-reunited-with-her-owner/",
+          "imageAlt": "Graphite illustration of a cat peeking out of an open shipping box.",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "stories": [
         {
